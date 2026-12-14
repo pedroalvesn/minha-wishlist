@@ -40,7 +40,22 @@
 
     function getStoreName(url) {
       try {
-        return new URL(url).hostname.replace('www.', '').split('.')[0];
+        const hostLabels = new URL(url).hostname.toLowerCase().split('.');
+        const nonStoreSubdomains = new Set(['www', 'm', 'mobile', 'pt', 'en', 'es', 'fr', 'de', 'it', 'nl', 'pl', 'ru', 'ja', 'zh', 'ko', 'br']);
+
+        while (hostLabels.length > 2 && nonStoreSubdomains.has(hostLabels[0])) {
+          hostLabels.shift();
+        }
+
+        const storeName = hostLabels[0];
+        const storeAliases = {
+          aliexpress: 'AliExpress',
+          amazon: 'Amazon',
+          ebay: 'eBay',
+          mercadolivre: 'Mercado Livre'
+        };
+
+        return storeAliases[storeName] || storeName.charAt(0).toUpperCase() + storeName.slice(1);
       } catch {
         return 'Loja';
       }

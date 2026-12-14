@@ -109,7 +109,6 @@ select {
 
 .store-badge {
   font-size: 0.72rem;
-  text-transform: uppercase;
   font-weight: 700;
   color: var(--muted);
   margin-bottom: 0.35rem;
