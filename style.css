@@ -108,15 +108,24 @@ select {
 .card-body { padding: 1rem; display: flex; flex-direction: column; flex: 1; }
 
 .store-badge {
-  font-size: 0.72rem;
-  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.12rem 0.45rem;
+  border: 1px solid rgba(229, 231, 235, 0.6);
+  border-radius: 0.35rem;
+  background: rgba(243, 244, 246, 0.45);
   color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.35;
   margin-bottom: 0.35rem;
 }
 
 .card-title {
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 0.75rem;
   display: -webkit-box;
   -webkit-line-clamp: 2;
