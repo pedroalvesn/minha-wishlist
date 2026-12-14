@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Desejos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">Minha<span>Wishlist</span></a>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Buscar presente...">
+    </div>
+    <a href="/admin" class="nav-link">Admin</a>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <p id="countText">Carregando presentes...</p>
+      <select id="sortSelect">
+        <option value="recent">Mais recentes</option>
+        <option value="price-asc">Menor preço</option>
+        <option value="price-desc">Maior preço</option>
+      </select>
+    </div>
+
+    <div id="productGrid" class="grid"></div>
+  </main>
+
+  <script>
+    let allProducts = [];
+
+    function parsePrice(str) {
+      if (!str) return 0;
+      const num = parseFloat(String(str).replace(/[^\d,]/g, '').replace(',', '.'));
+      return isNaN(num) ? 0 : num;
+    }
+
+    function getStoreName(url) {
+      try {
+        return new URL(url).hostname.replace('www.', '').split('.')[0];
+      } catch {
+        return 'Loja';
+      }
+    }
+
+    function render(list) {
+      const grid = document.getElementById('productGrid');
+      const countText = document.getElementById('countText');
+      countText.textContent = `${list.length} sugestão(ões) de presente`;
+
+      if (list.length === 0) {
+        grid.innerHTML = '<p>Nenhum item encontrado.</p>';
+        return;
+      }
+
+      grid.innerHTML = list.map(item => `
+        <article class="card">
+          <div class="card-img-wrap">
+            <img src="${item.image || 'https://via.placeholder.com/300?text=Sem+Imagem'}" alt="${item.title}" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="store-badge">${getStoreName(item.url)}</span>
+            <h2 class="card-title" title="${item.title}">${item.title}</h2>
+            <div class="card-price">${item.price ? 'R$ ' + item.price : 'Ver preço na loja'}</div>
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="btn">Ver na Loja</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterAndSort() {
+      const term = document.getElementById('searchInput').value.toLowerCase();
+      const sort = document.getElementById('sortSelect').value;
+
+      let filtered = allProducts.filter(p => p.title.toLowerCase().includes(term));
+
+      if (sort === 'price-asc') {
+        filtered.sort((a, b) => parsePrice(a.price) - parsePrice(b.price));
+      } else if (sort === 'price-desc') {
+        filtered.sort((a, b) => parsePrice(b.price) - parsePrice(a.price));
+      }
+
+      render(filtered);
+    }
+
+    async function init() {
+      const res = await fetch(`./produtos.json?t=${Date.now()}`);
+      allProducts = await res.json();
+      render(allProducts);
+    }
+
+    document.getElementById('searchInput').addEventListener('input', filterAndSort);
+    document.getElementById('sortSelect').addEventListener('change', filterAndSort);
+    init();
+  </script>
+</body>
+</html>
