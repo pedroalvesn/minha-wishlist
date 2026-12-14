@@ -5,7 +5,7 @@ export default async function handler(req, res) {
   try {
     const response = await fetch(url, {
       headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+        'User-Agent': 'MinhaWishlist/1.0 (+https://minha-wishlist-liart.vercel.app/)',
         'Accept-Language': 'pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7',
         'Accept': 'text/html,application/xhtml+xml'
       },
@@ -49,6 +49,21 @@ export default async function handler(req, res) {
 
     if (!title) title = getMeta('og:title') || (html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1] || '').trim();
     if (!image) image = getMeta('og:image') || getMeta('twitter:image');
+
+    if (!title || isGenericStoreTitle(title, url)) {
+      const productTitle = html.match(/<[^>]+id=["']productTitle["'][^>]*>([\s\S]*?)<\/[^>]+>/i)?.[1];
+      if (productTitle) {
+        title = productTitle
+          .replace(/<[^>]*>/g, ' ')
+          .replace(/&nbsp;|&#160;/gi, ' ')
+          .replace(/&amp;/gi, '&')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+    }
+
+    if (isGenericStoreTitle(title, url)) title = '';
+
     if (!price) {
       const metaPrice = getMeta('product:price:amount') || getMeta('og:price:amount');
       if (metaPrice) price = Number(metaPrice).toFixed(2).replace('.', ',');
@@ -60,10 +75,19 @@ export default async function handler(req, res) {
       if (priceMatch) price = priceMatch[1];
     }
 
-    const blocked = response.status === 403 || response.status === 503 || /captcha|robot/i.test(title);
+    const blocked = !response.ok || /captcha|robot/i.test(title);
 
     return res.status(200).json({ title, image, price, blocked });
   } catch (error) {
     return res.status(500).json({ error: 'Falha ao acessar URL', blocked: true });
   }
+}
+
+function isGenericStoreTitle(title, url) {
+  if (typeof title !== 'string' || !title.trim()) return false;
+
+  const hostname = new URL(url).hostname.replace(/^www\./i, '').toLowerCase();
+  const normalizedTitle = title.trim().toLowerCase();
+
+  return normalizedTitle === hostname || normalizedTitle === hostname.split('.')[0];
 }

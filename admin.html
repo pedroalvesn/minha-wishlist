@@ -74,6 +74,18 @@
       else { img.style.display = 'none'; }
     }
 
+    function isGenericStoreTitle(title, productUrl) {
+      if (!title) return false;
+
+      try {
+        const hostname = new URL(productUrl).hostname.replace(/^www\./i, '').toLowerCase();
+        const normalizedTitle = title.trim().toLowerCase();
+        return normalizedTitle === hostname || normalizedTitle === hostname.split('.')[0];
+      } catch {
+        return false;
+      }
+    }
+
     function renderAdminList() {
       const container = document.getElementById('adminList');
       container.innerHTML = products.map((p, index) => `
@@ -104,15 +116,18 @@
         const res = await fetch(`/api/scrape?url=${encodeURIComponent(url)}`);
         const data = await res.json();
 
-        if (data.title) document.getElementById('itemTitle').value = data.title;
+        const hasTitle = data.title && !isGenericStoreTitle(data.title, url);
+        if (hasTitle) document.getElementById('itemTitle').value = data.title;
         if (data.price) document.getElementById('itemPrice').value = data.price;
         if (data.image) {
           document.getElementById('itemImage').value = data.image;
           updatePreview();
         }
 
-        if (data.blocked || (!data.image && !data.price)) {
-          setStatus('A loja bloqueou parte da leitura automática. Preencha o que faltou manualmente.', true);
+        if (data.blocked || (!hasTitle && !data.image && !data.price)) {
+          setStatus('A loja não disponibilizou os dados automaticamente. Confira os campos e complete o que faltar manualmente.', true);
+        } else if (!hasTitle || !data.image || !data.price) {
+          setStatus('Alguns dados não foram encontrados. Confira os campos e complete o que faltar manualmente.', true);
         } else {
           setStatus('Dados extraídos com sucesso! Confira e clique em "Adicionar à Lista".');
         }
