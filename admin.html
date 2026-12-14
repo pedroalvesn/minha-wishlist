@@ -14,15 +14,15 @@
 
   <main class="container">
     <section class="admin-panel">
-      <h2 style="margin-bottom: 1rem;">Adicionar Novo Presente</h2>
+      <h2 style="margin-bottom: 1rem;">Adicionar novo presente</h2>
 
       <div class="form-group">
-        <label>Senha de Admin (definida na Vercel)</label>
+        <label>Senha de admin (definida na Vercel)</label>
         <input type="password" id="adminPassword" placeholder="Sua senha secreta">
       </div>
 
       <div class="form-group">
-        <label>Link do Produto (Amazon, Mercado Livre, AliExpress, etc.)</label>
+        <label>Link do produto (Amazon, Mercado Livre, AliExpress, etc.)</label>
         <div class="url-row">
           <input type="url" id="itemUrl" placeholder="https://...">
           <button type="button" class="btn btn-secondary" id="btnFetch">Buscar Dados</button>
@@ -30,7 +30,7 @@
       </div>
 
       <div class="form-group">
-        <label>Nome / Descrição curta</label>
+        <label>Nome ou descrição do produto</label>
         <input type="text" id="itemTitle" placeholder="Ex: Fone Bluetooth JBL">
       </div>
 
@@ -45,14 +45,14 @@
         <img id="imgPreview" class="preview-img" alt="Preview">
       </div>
 
-      <button type="button" class="btn" id="btnAdd">Adicionar à Lista</button>
+      <button type="button" class="btn" id="btnAdd">Adicionar à lista</button>
       <p id="statusMsg" class="status-msg"></p>
     </section>
 
     <section>
       <div class="toolbar">
-        <h2>Itens na Lista</h2>
-        <button type="button" class="btn" id="btnSaveGithub">Salvar e Publicar no GitHub</button>
+        <h2>Itens na lista</h2>
+        <button type="button" class="btn" id="btnSaveGithub">Salvar e publicar no GitHub</button>
       </div>
       <div id="adminList"></div>
     </section>
