@@ -1,9 +1,58 @@
 [
   {
-    "id": "1710000000000",
-    "title": "Kindle 11ª Geração - 16 GB (Preto)",
-    "price": "499,00",
-    "image": "https://m.media-amazon.com/images/I/81ZvbEt1aAL._AC_SL1500_.jpg",
-    "url": "https://www.amazon.com.br/dp/B09SWTG9GF"
+    "id": "1797289777443",
+    "title": "Vinil Fred Again - USB",
+    "price": "344,79",
+    "image": "",
+    "url": "https://www.amazon.com.br/LP-VINIL-Fred-again-USB/dp/B0FSF4N752/ref=sr_1_3?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=14WZSKXL57CH9&dib=eyJ2IjoiMSJ9.JJbEEmGqhC1WYSsAg4_6RBlMERhVQ1zUfpFVoXuh0WxDLCRsH60zFMcXSyuNkb8dR9ah1HVg2rrIB48WCgPoCc_din7xzL0KEtPfbkoP5ppJPDRFriBbaLglDd7lWydTqapeNrpmGHnLdZOj6A1sRlISs98l1T11OIqhxTMpztYRJfDJMfhXTLvQJ3iOQw4T4R5y__UZQTXLPBGW_ApD-tRozDtNYGHHZdKnDKJoLVsAPuauSCMAB9iLS1Leknd4PI5JNqmovNqY7IE__em_csaMePTvVA3bQu5wYEkgSmw.hmYO0dEY1W_GQa9jEOnL1ivZF3zFleWpYq4w5mkhtlc&dib_tag=se&keywords=fred+again+vinil&qid=1794936024&sprefix=fred+again+vini%2Caps%2C252&sr=8-3&ufe=app_do%3Aamzn1.fos.8f854eee-6ae2-4fe8-a624-159df7eff2c9"
+  },
+  {
+    "id": "1797289746409",
+    "title": "Vinil Fred Again - Actual Life 3",
+    "price": "690,89",
+    "image": "",
+    "url": "https://www.amazon.com.br/Fred-Again-Actual-Life-September/dp/B0DZ1MQBXS/ref=sr_1_4?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=14WZSKXL57CH9&dib=eyJ2IjoiMSJ9.JJbEEmGqhC1WYSsAg4_6RBlMERhVQ1zUfpFVoXuh0WxDLCRsH60zFMcXSyuNkb8dR9ah1HVg2rrIB48WCgPoCc_din7xzL0KEtPfbkoP5ppJPDRFriBbaLglDd7lWydTqapeNrpmGHnLdZOj6A1sRlISs98l1T11OIqhxTMpztYRJfDJMfhXTLvQJ3iOQw4T4R5y__UZQTXLPBGW_ApD-tRozDtNYGHHZdKnDKJoLVsAPuauSCMAB9iLS1Leknd4PI5JNqmovNqY7IE__em_csaMePTvVA3bQu5wYEkgSmw.hmYO0dEY1W_GQa9jEOnL1ivZF3zFleWpYq4w5mkhtlc&dib_tag=se&keywords=fred+again+vinil&qid=1794936024&sprefix=fred+again+vini%2Caps%2C252&sr=8-4&ufe=app_do%3Aamzn1.fos.5e49d35c-ea42-48bc-ada8-50731a0357a6"
+  },
+  {
+    "id": "1797289714217",
+    "title": "Vinil Fred Again - ten days",
+    "price": "322,11",
+    "image": "",
+    "url": "https://www.amazon.com.br/ten-days-Fred-again/dp/B0DBQCM85Z/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=14WZSKXL57CH9&dib=eyJ2IjoiMSJ9.JJbEEmGqhC1WYSsAg4_6RBlMERhVQ1zUfpFVoXuh0WxDLCRsH60zFMcXSyuNkb8dR9ah1HVg2rrIB48WCgPoCc_din7xzL0KEtPfbkoP5ppJPDRFriBbaLglDd7lWydTqapeNrpmGHnLdZOj6A1sRlISs98l1T11OIqhxTMpztYRJfDJMfhXTLvQJ3iOQw4T4R5y__UZQTXLPBGW_ApD-tRozDtNYGHHZdKnDKJoLVsAPuauSCMAB9iLS1Leknd4PI5JNqmovNqY7IE__em_csaMePTvVA3bQu5wYEkgSmw.hmYO0dEY1W_GQa9jEOnL1ivZF3zFleWpYq4w5mkhtlc&dib_tag=se&keywords=fred+again+vinil&qid=1794936024&sprefix=fred+again+vini%2Caps%2C252&sr=8-1&ufe=app_do%3Aamzn1.fos.5e49d35c-ea42-48bc-ada8-50731a0357a6"
+  },
+  {
+    "id": "1797289677760",
+    "title": "Vinil Bad Omens - Concrete Jungle [the OST]",
+    "price": "349,27",
+    "image": "",
+    "url": "https://www.amazon.com.br/CONCRETE-JUNGLE-Green-Orange-Marble/dp/B0DJB5JJXF/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2BV9AXP479MBX&dib=eyJ2IjoiMSJ9.klQ6FGsDdN9omnHRxl0arlzVq2sb9Vsz1nzRjdCh0z6DplSlAwSFn5CMbyd0yN7N4PsUogrs39x0pw3A3Y6xVoT_YB0t6ZNi0dWkp9R59XHUG3qyzRVvWAzzCzyQ_LGr.QFRlnjiTkU7tVt4rC27shpu43L7TkAI6s3YkJ7gf6ig&dib_tag=se&keywords=bad+omens+the+death+of+peace+of+mind&qid=1794935876&sprefix=bad+omens+the+death+of+pea+of+mind%2Caps%2C244&sr=8-2&ufe=app_do%3Aamzn1.fos.039ad06c-756b-42cf-b2ab-dcc42e7aa5c9"
+  },
+  {
+    "id": "1797289624856",
+    "title": "Vinil Fred Again - Actual Life",
+    "price": "296,07",
+    "image": "",
+    "url": "https://www.amazon.com.br/Actual-Life-April-14-December/dp/B0BLHVJRP4/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=14WZSKXL57CH9&dib=eyJ2IjoiMSJ9.JJbEEmGqhC1WYSsAg4_6RBlMERhVQ1zUfpFVoXuh0WxDLCRsH60zFMcXSyuNkb8dR9ah1HVg2rrIB48WCgPoCc_din7xzL0KEtPfbkoP5ppJPDRFriBbaLglDd7lWydTqapeNrpmGHnLdZOj6A1sRlISs98l1T11OIqhxTMpztYRJfDJMfhXTLvQJ3iOQw4T4R5y__UZQTXLPBGW_ApD-tRozDtNYGHHZdKnDKJoLVsAPuauSCMAB9iLS1Leknd4PI5JNqmovNqY7IE__em_csaMePTvVA3bQu5wYEkgSmw.hmYO0dEY1W_GQa9jEOnL1ivZF3zFleWpYq4w5mkhtlc&dib_tag=se&keywords=fred+again+vinil&qid=1794936024&sprefix=fred+again+vini%2Caps%2C252&sr=8-2&ufe=app_do%3Aamzn1.fos.039ad06c-756b-42cf-b2ab-dcc42e7aa5c9"
+  },
+  {
+    "id": "1797289585607",
+    "title": "Vinil Poppy - Empty Hands",
+    "price": "278,58",
+    "image": "",
+    "url": "https://www.amazon.com.br/Empty-Hands-Blue-Pink-Poppy/dp/B0GDW9JZV6/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3AAZ3FIPO6SZW&dib=eyJ2IjoiMSJ9.aZvOAJg2x4EwmlPw6OsCMsCxEIXTAneXuri4ulXwvB5bnZYp38yNcMT_slVhda2D9W1MWwEJc_mPoN4-FLnS6Q.wLnRzpCWtXtj74OzqTkPTnpRjX5cQGVJV159FvD6hFg&dib_tag=se&keywords=poppy+empty+hands&qid=1794935673&sprefix=poppy+empty+hand%2Caps%2C246&sr=8-2&ufe=app_do%3Aamzn1.fos.039ad06c-756b-42cf-b2ab-dcc42e7aa5c9"
+  },
+  {
+    "id": "1797289544255",
+    "title": "Vinil Fred Again - Actual Life 2",
+    "price": "243,12",
+    "image": "",
+    "url": "https://www.amazon.com.br/Actual-Life-February-October-2021/dp/B09TZCJNZZ/ref=sr_1_6?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=ELNK91WUBGDZ&dib=eyJ2IjoiMSJ9.JJbEEmGqhC1WYSsAg4_6RBlMERhVQ1zUfpFVoXuh0Wy4Jq8guxDFODjK1Oo5Mve7qf108zzddU8K7Z_jZHcuTkFzWWIVUG6DSvfWVbu9U8IBjCcu7AE28pjjCegID9_LtpIQrQXkNik16bIzGDROAY2PKcAc9muxvYNelGyb3DKDQEW3nbn99TMU_ra3iCLAraUTNpuAqMNF2tM7ByQm2NZxATEG6sfNS69s_GpKAHkc1PzxzmFX84_Gq5sAlu-6MzQH1NDUo7F07IE1oj73RfWPHpkPT7ySX6h2gUq7sAw.75dJDcUgigtt96Hk-WzQ-NLdhpAOOf-tE3GUUqT78QA&dib_tag=se&keywords=fred+again&qid=1794936898&sprefix=fred+again%2Caps%2C278&sr=8-6&ufe=app_do%3Aamzn1.fos.039ad06c-756b-42cf-b2ab-dcc42e7aa5c9"
+  },
+  {
+    "id": "1797289489881",
+    "title": "CD Poppy - Empty Hands",
+    "price": "153,16",
+    "image": "",
+    "url": "https://www.amazon.com.br/Empty-Hands-Poppy/dp/B0FYGXDNKQ/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3AAZ3FIPO6SZW&dib=eyJ2IjoiMSJ9.aZvOAJg2x4EwmlPw6OsCMsCxEIXTAneXuri4ulXwvB5bnZYp38yNcMT_slVhda2D9W1MWwEJc_mPoN4-FLnS6Q.wLnRzpCWtXtj74OzqTkPTnpRjX5cQGVJV159FvD6hFg&dib_tag=se&keywords=poppy+empty+hands&qid=1794935673&sprefix=poppy+empty+hand%2Caps%2C246&sr=8-1&ufe=app_do%3Aamzn1.fos.039ad06c-756b-42cf-b2ab-dcc42e7aa5c9"
   }
 ]
